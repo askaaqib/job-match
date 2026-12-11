@@ -4,6 +4,8 @@ Paste a CV and a job description. See which requirements the CV covers and which
 
 **Live demo:** https://hafiz-aqib-akhtar.netlify.app/ai/job-match/
 
+![Cover](cover.png)
+
 ![Screenshot](screenshot.png)
 
 **Model:** Xenova/all-MiniLM-L6-v2 (sentence embeddings)
